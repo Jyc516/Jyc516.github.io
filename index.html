@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yuchen Jiang - AI & Robotics Researcher at SJTU">
+    <title>Yuchen Jiang</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            margin-bottom: 50px;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 30px;
+        }
+
+        .header-content {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .profile-photo {
+            flex-shrink: 0;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #e0e0e0;
+        }
+
+        .header-text {
+            flex: 1;
+            min-width: 0;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .brief-bio {
+            font-size: 1.05em;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        p {
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+
+        .experience-item {
+            margin-bottom: 30px;
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+            flex-wrap: wrap;
+        }
+
+        .experience-title {
+            font-weight: 600;
+            font-size: 1.1em;
+            color: #1a1a1a;
+        }
+
+        .experience-date {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        .experience-role {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .contact-links {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        a:hover {
+            color: #0052a3;
+            text-decoration: underline;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .header-content {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .profile-photo {
+                width: 150px;
+                height: 150px;
+                margin-bottom: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            .experience-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <img src="yuchen-jiang.jpg" alt="Yuchen Jiang" class="profile-photo">
+                <div class="header-text">
+                    <h1>Yuchen Jiang</h1>
+                    <div class="subtitle">Undergraduate, School of Artificial Intelligence, Shanghai Jiao Tong University</div>
+                    <div class="brief-bio">
+                        Interested in <strong>robot learning, embodied intelligence, and robotics</strong> — building robots that can operate robustly and autonomously in real-world uncertainty.
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section id="about">
+            <h2>About</h2>
+            <p>
+                I'm an undergraduate studying AI at SJTU, focusing on <strong>robot learning, embodied intelligence, and robotics</strong>. I aspire to leverage full-stack robotics to explore frontier challenges in robot learning, enabling robots to move beyond performing predefined tasks in idealized environments and become capable of operating robustly, safely, and reliably amid real-world uncertainties.
+            </p>
+            <p>
+                I hope to advance robots' ability to <strong>make flexible autonomous decisions and execute versatile physical movements</strong> in complex environments. I'm driven to push beyond the limitations of existing approaches, explore innovative technical directions, and develop robotic control systems that are genuinely useful, high-performing, and <strong>truly impressive</strong>.
+            </p>
+        </section>
+
+        <section id="experience">
+            <h2>Experience & Projects</h2>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <span class="experience-title">SJTU RoboMaster Team</span>
+                    <span class="experience-date">2025–2026</span>
+                </div>
+                <div class="experience-role">Control, Embedded Systems & Hardware Integration</div>
+                <ul>
+                    <li>Independently developed <strong>tilt-balancing chassis kinematics and control solution</strong> for wheel-legged robot</li>
+                    <li>Enabled <strong>omnidirectional tilting-gyro capability</strong> on wheeled-legged platform — a novel locomotion mechanism for agile maneuvering</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <span class="experience-title">FRC Team 6940</span>
+                    <span class="experience-date">2021–2023</span>
+                </div>
+                <div class="experience-role">Mechanical Lead</div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="contact-links">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <a href="mailto:jiangyuchen0516@sjtu.edu.cn">jiangyuchen0516@sjtu.edu.cn</a>
+                </div>
+                <div class="contact-item">
+                    <span>💻</span>
+                    <a href="https://github.com/Jyc516" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
